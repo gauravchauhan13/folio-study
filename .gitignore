@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.venv/
+.uv-cache/
+.npm-cache/
+*.log
+*.pyc
+__pycache__/
+.pytest_cache/
+.study/
+.models/
+.env
+.test-*
+
